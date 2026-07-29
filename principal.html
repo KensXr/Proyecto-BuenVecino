@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>El Buen Vecino</title>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#bcefc5",
+                    "outline-variant": "#c1c9bf",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "secondary-fixed-dim": "#ffb68b",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#8c4f25",
+                    "outline": "#717971",
+                    "on-surface-variant": "#414941",
+                    "secondary-container": "#ffaf7d",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "inverse-surface": "#303030",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#cbfed4",
+                    "on-primary-fixed": "#00210d",
+                    "inverse-on-surface": "#f2f0f0",
+                    "on-secondary-fixed-variant": "#6f3810",
+                    "on-background": "#1b1c1c",
+                    "on-tertiary-container": "#f4f1ea",
+                    "tertiary": "#565651",
+                    "surface-container-highest": "#e4e2e1",
+                    "primary-container": "#4a7856",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#f0eded",
+                    "surface-container-low": "#f5f3f3",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "surface": "#fbf9f8",
+                    "on-surface": "#1b1c1c",
+                    "secondary-fixed": "#ffdbc8",
+                    "primary-fixed-dim": "#a1d2aa",
+                    "inverse-primary": "#a1d2aa",
+                    "on-primary-fixed-variant": "#225031",
+                    "tertiary-container": "#6f6e69",
+                    "on-secondary-container": "#794017",
+                    "primary": "#325f3f",
+                    "on-secondary-fixed": "#321300",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "background": "#fbf9f8",
+                    "surface-variant": "#e4e2e1",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#3a6847",
+                    "tertiary-fixed": "#e5e2db",
+                    "surface-bright": "#fbf9f8",
+                    "surface-container-high": "#eae8e7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "container-max": "1200px",
+                    "margin-desktop": "40px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0px 4px 20px rgba(74, 120, 86, 0.08);
+        }
+        .hover-lift {
+            transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 8px 30px rgba(74, 120, 86, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-container-low w-full top-0 z-50 sticky transition-all duration-300" id="topNav">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed tracking-tight flex items-center gap-2 scale-95 active:duration-150 ease-in-out hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+                El Buen Vecino
+            </a>
+<!-- Navigation Links (Web) -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg transition-all px-2 scale-95 active:duration-150 ease-in-out" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="#objetivo">Objetivo</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="#noticias">Noticias</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="#contacto">Contacto</a>
+</nav>
+<!-- Trailing Action -->
+<button class="hidden md:flex items-center gap-2 bg-primary text-on-primary font-label-sm text-label-sm py-2 px-6 rounded-full hover-lift scale-95 active:duration-150 ease-in-out">
+<span>Entrar</span>
+<span class="material-symbols-outlined text-sm">login</span>
+</button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" id="mobileMenuBtn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Mobile Navigation (Hidden by default) -->
+<div class="fixed inset-0 bg-surface z-40 hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
+<a class="text-primary font-bold text-headline-md font-headline-md border-b border-surface-variant pb-2" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="#objetivo">Objetivo</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="#noticias">Noticias</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="#contacto">Contacto</a>
+<button class="mt-8 bg-primary text-on-primary font-label-sm text-label-sm py-3 px-6 rounded-full w-full flex justify-center items-center gap-2">
+<span>Entrar</span>
+<span class="material-symbols-outlined text-sm">login</span>
+</button>
+</div>
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[819px] flex items-center bg-surface-container-low overflow-hidden" id="inicio">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 opacity-20 bg-cover bg-center" data-alt="A warm, brightly lit scene at a local farmers market. Neighbors are smiling and exchanging fresh produce over a wooden stall. The lighting is soft and inviting, emphasizing an organic, community-driven atmosphere with a sage green and natural tone palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpJat3qr-S0t_lBRoS70ZNyOnmRPJv-qkos-u9TzaSlt_BdAZE1q1cF7RxG87c-FHAvwnsYUDhg0Utr9gMKbGDicuo3yhsmLChzX669svXIWcq3SB1f0weFhW53oB0CUCok5vdxyy6Lyz_HPa0v5pBLnABgZms2ZnwO787sHq1_t_F210GMwWTz4-2QgHWzst5hl-0mBWA7gkHIY8t8Gh2hWZe-UW0GF89vzkW-Rt65lrgAmeaoZzUR5k8mAygB_ntwZg46Rhoqg');">
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full relative z-10 grid md:grid-cols-2 gap-gutter items-center py-16">
+<!-- Hero Text -->
+<div class="flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-4 py-2 rounded-full w-fit">
+<span class="material-symbols-outlined text-sm">diversity_3</span>
+                        Red de apoyo local
+                    </div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary">
+                        Cultivando confianza en la comunidad.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Conectamos a vecinos con comercios locales para asegurar que el alimento llegue a quienes más lo necesitan, fomentando una economía solidaria.
+                    </p>
+<!-- Main Actions -->
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<button class="flex-1 bg-primary text-on-primary font-label-sm text-label-sm py-4 px-8 rounded-full hover-lift flex justify-center items-center gap-2 shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">storefront</span>
+                            Soy comerciante
+                        </button>
+<button class="flex-1 bg-surface-container-lowest border-2 border-primary text-primary font-label-sm text-label-sm py-4 px-8 rounded-full hover-lift flex justify-center items-center gap-2 hover:border-secondary hover:text-secondary transition-colors">
+<span class="material-symbols-outlined">shopping_basket</span>
+                            Busco alimento
+                        </button>
+</div>
+</div>
+<!-- Hero Image Grid (Bento Style) -->
+<div class="hidden md:grid grid-cols-2 gap-4 h-[500px]">
+<div class="col-span-1 row-span-2 rounded-2xl overflow-hidden ambient-shadow">
+<img alt="Fresh vegetables in a box" class="w-full h-full object-cover" data-alt="A wooden crate overflowing with vibrant, fresh, organic vegetables like carrots, greens, and tomatoes. Set against a clean, bright, light-mode background. The aesthetic is healthy, local, and earthy with prominent greens and soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3UdIHGHO5aB4jjRQW1EslzrzcprhNqyFDsabvlhjtLLSgEMNL_HNThg0oYWsuvLsNURYeNOZeHIONspSei6nC-9_zTh6E7C8a3mhQrQFQGd2NzpGLm_Pl2YAdTFldwYHligi44xSDr-eoBfdG1-qP6rMvWEB-FsZqT267dBT3qff_Equahx6CSxAFoL7VD2vYm_FViQNYACZ7l2vjBigEOaHiTuV2TiQqypK9cclUP7evt19MIC5Mv7R73sknAaQj2G3yBez3_Q"/>
+</div>
+<div class="col-span-1 row-span-1 rounded-2xl overflow-hidden ambient-shadow">
+<img alt="Baker handing bread" class="w-full h-full object-cover" data-alt="Close up of hands exchanging a freshly baked loaf of artisan bread over a counter. The mood is warm, human, and focused on neighborly connection. Soft, bright, organic lighting with a minimalist background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoCzw0ubN1ZSPw9LoosXe9rNZRk_3iU_OsFBI6nT5BUUoMBZfbpIqSo3bx0kL6y1tOpowdFa3iOq5COBKk1FjEVrPY90B2c2lm13YrxZ1WTWoXk99NPgWdpMqxsjj6aA5s6APUB5AQi5Q4bE0fxK2xDIHOq5YmeEW5J3j4SRoJ0s0MuTwH9vnoEutd7QHVhzg_lAXy4y1a1Uqox0TKmGGiIuV1pSNduCSM3cPwFkUHORV8lZxJ5LcRUN7Xp7OD6qbTeAvNTpfpFQ"/>
+</div>
+<div class="col-span-1 row-span-1 rounded-2xl overflow-hidden bg-primary-container p-6 flex flex-col justify-end text-on-primary-container ambient-shadow">
+<span class="material-symbols-outlined text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<h3 class="font-headline-md text-headline-md font-semibold mb-1">Impacto Real</h3>
+<p class="font-body-md text-body-md opacity-90">+500 familias conectadas</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Plataforma de Apoyo Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="objetivo">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-headline-md md:text-headline-md text-primary mb-4">Plataforma de apoyo y comercio solidario</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Descubre cómo funciona nuestra red de apoyo mutuo en tres sencillos pasos.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-[16px] p-6 ambient-shadow hover-lift">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">inventory</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Los comercios publican</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Panaderías, verdulerías y mercados locales listan alimentos excedentes o canastas solidarias a bajo costo.</p>
+<!-- Progress Bar Example -->
+<div class="w-full">
+<div class="flex justify-between text-label-sm font-label-sm text-tertiary mb-2">
+<span>Meta diaria de rescate</span>
+<span>80%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[80%] rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-[16px] p-6 ambient-shadow hover-lift">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">search</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Los vecinos encuentran</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Personas que necesitan apoyo o desean colaborar exploran las ofertas disponibles en su radio vecinal cercano.</p>
+<!-- Chips Example -->
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-on-surface px-3 py-1 rounded-lg text-xs font-semibold">Frutas y Verduras</span>
+<span class="bg-surface-container text-on-surface px-3 py-1 rounded-lg text-xs font-semibold">Panadería</span>
+<span class="bg-surface-container text-on-surface px-3 py-1 rounded-lg text-xs font-semibold">Lácteos</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-[16px] p-6 ambient-shadow hover-lift">
+<div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">handshake</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">La comunidad se fortalece</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">El intercambio se realiza de forma directa, generando lazos de confianza y reduciendo el desperdicio de alimentos.</p>
+</div>
+</div>
+</section>
+<!-- Social / Contact Section -->
+<section class="py-24 bg-surface-container-low px-margin-mobile md:px-margin-desktop" id="contacto">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row gap-gutter items-center">
+<!-- Contact Form / Info -->
+<div class="w-full md:w-1/2 flex flex-col gap-8">
+<div>
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-headline-md md:text-headline-md text-primary mb-4">Contacto Social</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">¿Tienes dudas o quieres registrar tu organización vecinal? Escríbenos.</p>
+</div>
+<form class="flex flex-col gap-4 bg-surface-container-lowest p-8 rounded-[16px] ambient-shadow">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface block mb-2">Nombre</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all text-body-md font-body-md" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface block mb-2">Mensaje</label>
+<textarea class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all text-body-md font-body-md" placeholder="¿En qué te podemos ayudar?" rows="4"></textarea>
+</div>
+<button class="mt-4 bg-primary text-on-primary font-label-sm text-label-sm py-3 px-6 rounded-full hover-lift flex justify-center items-center gap-2" type="button">
+                            Enviar mensaje
+                            <span class="material-symbols-outlined text-sm">send</span>
+</button>
+</form>
+</div>
+<!-- Minimalist Map Placeholder -->
+<div class="w-full md:w-1/2 h-[500px] rounded-[16px] overflow-hidden bg-surface-container relative ambient-shadow flex items-center justify-center">
+<!-- This represents the map area requested in the sketch -->
+<img alt="Minimalist map representation" class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="A top-down, minimalist style map showing stylized community blocks and green spaces. The map uses a very light color palette dominated by whites, light greys, and soft sage greens to indicate parks and community centers. Clean, modern, organic aesthetic." data-location="Ciudad Local" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB34zdOuIZO8hXNTAqtkCn6jhL69zb_xBqQBNc2HU7s0CZ3nbE0OvOMdhAOg4CRJx2uNDXbAN-av9iybTyWk7wZjc2P112UpXM48etOZeolHJ5QMHshMsbYcp461_rPdAA4t5WU4cxbmM-xclDPx-64gAsmM1NfxrIUFNbBDr0MRGSkkY8MjraHSTEYb_sAajnNzAcAUjpjbd5y8Y9z2K5oBWfnbiX_ksl1WHYKncWvvkTPrJyHeAKw6xKI28XR9qGDWTJpW7-0UQ"/>
+<div class="relative z-10 bg-surface-container-lowest/90 backdrop-blur-sm p-6 rounded-2xl text-center ambient-shadow max-w-sm">
+<span class="material-symbols-outlined text-primary text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Red Activa</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Estamos presentes en más de 20 barrios de la ciudad. Encuentra tu nodo vecinal más cercano.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-dim w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto border-t border-outline-variant/20">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed opacity-80 hover:opacity-100 duration-200 flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+            El Buen Vecino
+        </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Preguntas Frecuentes</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Voluntariado</a>
+</div>
+<div class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim text-center md:text-right">
+            © 2026 El Buen Vecino. Cultivando confianza en la comunidad.
+        </div>
+</footer>
+<script>
+        // Simple mobile menu toggle
+        const btn = document.getElementById('mobileMenuBtn');
+        const menu = document.getElementById('mobileNav');
+        const icon = btn.querySelector('.material-symbols-outlined');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            
+            if(menu.classList.contains('flex')) {
+                icon.textContent = 'close';
+                document.body.style.overflow = 'hidden';
+            } else {
+                icon.textContent = 'menu';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Close mobile menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+                icon.textContent = 'menu';
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        // Add subtle shadow to TopNav on scroll
+        const topNav = document.getElementById('topNav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                topNav.classList.add('ambient-shadow');
+            } else {
+                topNav.classList.remove('ambient-shadow');
+            }
+        });
+    </script>
+</body></html>

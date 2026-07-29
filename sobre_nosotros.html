@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sobre Nosotros | El Buen Vecino</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#717971",
+                    "on-background": "#1b1c1c",
+                    "on-primary": "#ffffff",
+                    "background": "#fbf9f8",
+                    "on-primary-container": "#cbfed4",
+                    "surface-container-highest": "#e4e2e1",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dcd9d9",
+                    "secondary-container": "#ffaf7d",
+                    "inverse-on-surface": "#f2f0f0",
+                    "on-surface": "#1b1c1c",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "tertiary-fixed": "#e5e2db",
+                    "primary": "#325f3f",
+                    "on-secondary-fixed": "#321300",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#a1d2aa",
+                    "surface-bright": "#fbf9f8",
+                    "primary-container": "#4a7856",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "on-primary-fixed": "#00210d",
+                    "primary-fixed": "#bcefc5",
+                    "on-primary-fixed-variant": "#225031",
+                    "on-secondary-container": "#794017",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e4e2e1",
+                    "surface-container": "#f0eded",
+                    "on-surface-variant": "#414941",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#ffb68b",
+                    "outline-variant": "#c1c9bf",
+                    "tertiary": "#565651",
+                    "surface-container-low": "#f5f3f3",
+                    "secondary-fixed": "#ffdbc8",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#6f6e69",
+                    "secondary": "#8c4f25",
+                    "surface-container-high": "#eae8e7",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "on-secondary-fixed-variant": "#6f3810",
+                    "inverse-primary": "#a1d2aa",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#fbf9f8",
+                    "on-tertiary-container": "#f4f1ea",
+                    "inverse-surface": "#303030",
+                    "surface-tint": "#3a6847"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "container-max": "1200px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-shadow {
+            box-shadow: 0px 4px 20px rgba(74, 120, 86, 0.08);
+        }
+        .organic-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="bg-surface sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md md:text-display-lg text-primary tracking-tight font-extrabold">
+                El Buen Vecino
+            </div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Inicio</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm" href="#">Sobre nosotros</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Noticias</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Contacto</a>
+<button class="ml-4 bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm organic-transition hover:scale-105 active:scale-95">
+                    Entrar
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-2 hover:bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Section: Sobre nosotros -->
+<section class="py-16 md:py-24 grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 space-y-6">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary leading-tight">
+                    Sobre nosotros
+                </h1>
+<div class="space-y-4 max-w-xl">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Nacimos de la convicción de que nadie debería sentirse solo en su propia cuadra. El Buen Vecino es una iniciativa comunitaria dedicada a tejer redes de solidaridad local y apoyo mutuo.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Desde compartir herramientas hasta cuidar a las mascotas de un vecino enfermo, creemos que los pequeños actos de bondad son la base de una sociedad más resiliente. Nuestra plataforma facilita estas conexiones, eliminando las barreras digitales para priorizar el contacto humano genuino y la confianza vecinal.
+                    </p>
+</div>
+</div>
+<div class="md:col-span-5 relative group">
+<div class="aspect-[4/3] rounded-xl overflow-hidden ambient-shadow border border-surface-variant/30">
+<img class="w-full h-full object-cover organic-transition group-hover:scale-105" data-alt="A warm, candid photo of diverse neighbors of various ages laughing together in a shared community garden. The scene is bathed in golden hour sunlight, creating a welcoming and organic atmosphere. The colors are natural and warm, featuring soft greens and earth tones that align with a minimalist community-focused brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsQn9VOGKoYOfDYnuCeR43gm96z8vB3nUF4Zmcs4R69-LLunth4OUNtd3N_6a9ZxwOpncThAAK78Silh_g8XXII26gaXg6Gh5KFxjk8lWWUTj_mwBs130h9QG8oMWNa-SDFDNICC1vFU5UBXkT9cxvoJ4CdPEooxGVAQbjoMWovKj1JpHtz6pCzNJgaL1KED1Wjh-dzZu0fKg64E7W1YSZfptn9Hl1RIWIRna0Fk9SOUmMn_p3mgA9HmsmcMbZ6iZK7BoeU2gPWw"/>
+</div>
+</div>
+</section>
+<!-- Section: Objetivo -->
+<section class="py-16 md:py-24 border-t border-surface-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<div class="md:col-span-6 space-y-6 order-2 md:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square rounded-xl overflow-hidden ambient-shadow border border-surface-variant/30 group">
+<img class="w-full h-full object-cover organic-transition group-hover:scale-110" data-alt="Close up of two people from different generations holding hands in a gesture of support and unity. The lighting is soft and high-key, emphasizing a clean and professional look within a warm community context. The image uses a palette of soft neutrals and sage green accents to match the brand identity of mutual aid." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw0k6RPT4RvpQ_tj4y-eQFku-Gm0y4caoDlKr0pUm_xAJz-79BFt-TNht2TYHcsWoSz4viUI2pxFrNBOpoKxr8lYOGLAFSfv4K1N385p-rR3_q7wmV_b8HbNc5UI2FRd-LvqJ2jjiD2f62oPMKOJPiTA-BUjzjnSOVoMdT4ycT10DJKONrhyfxmcOmgl4ToTjIpjRnqzaFsd4_EKRy9xg0RTQ5wqhOdACkTXoeGkKSEHW5_4Pgg438LSjHSTYsGVO9pi5lihikyA"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden ambient-shadow border border-surface-variant/30 group mt-8">
+<img class="w-full h-full object-cover organic-transition group-hover:scale-110" data-alt="A top-down view of community members sharing a simple, healthy meal on a rustic wooden table. Hands are seen reaching for bread and fresh vegetables, symbolizing collaboration and local commerce. The lighting is bright and natural, maintaining a minimalist and organic feel that fosters trust and neighborly connection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXm97KkUBOD7O2qsemLiaDHi6D54FeU0a5vkroU1KwHmFYuC_kDlHC4M5Ziyweg2IyX_4gzZfNxULWvyhzGKsTlbgDu89IHIR83fmPw-wGXOjWFQbKs2ogfcPbiIZVImFyAJ0oTBYaLE4ydlk1akPX7ZsyZUBSC45bNWu_7QLM5OZp7XEw5p44MnhfMN_n3ZHAJhPiN5c2HmRzxrhziaMBZ-x0QsJI6J6dtrraK3KUQ71fkKLf2l2j01r1kuKzDUgUrifFKGvDuQ"/>
+</div>
+</div>
+</div>
+<div class="md:col-span-6 space-y-6 order-1 md:order-2 md:pl-12">
+<h2 class="font-headline-md text-headline-md text-secondary border-l-4 border-secondary-container pl-4">
+                        Objetivo
+                    </h2>
+<div class="space-y-4">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Nuestra misión es transformar los barrios en comunidades activas donde el intercambio de favores y el conocimiento local sea la norma, no la excepción.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Buscamos reducir la alienación urbana mediante herramientas tecnológicas que fomenten la seguridad participativa, el comercio de cercanía y el voluntariado de proximidad. Queremos que cada habitante se convierta en un pilar fundamental de su entorno social.
+                        </p>
+<div class="pt-4">
+<button class="bg-primary-container text-on-primary px-8 py-3 rounded-xl font-label-sm text-label-sm organic-transition hover:bg-primary-container/90 hover:shadow-lg">
+                                Descubre nuestro impacto
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Contacto (Bento-style snippet) -->
+<section class="py-16 md:py-24 bg-surface-container-low rounded-3xl p-8 md:p-16 mb-16 overflow-hidden relative">
+<div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<h2 class="font-headline-md text-headline-md text-primary">Contacto</h2>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary organic-transition group-hover:bg-primary group-hover:text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">phone_in_talk</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-outline">Llámanos</p>
+<p class="text-headline-md font-headline-md text-on-surface">352 123 4567</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary organic-transition group-hover:bg-secondary group-hover:text-on-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">alternate_email</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-outline">Instagram</p>
+<p class="text-headline-md font-headline-md text-on-surface">@elbuenvecino_org</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface border border-surface-variant p-8 rounded-2xl ambient-shadow">
+<h3 class="font-headline-md text-headline-md mb-6">Envíanos un mensaje</h3>
+<form class="space-y-4" onsubmit="event.preventDefault();">
+<div>
+<label class="font-label-sm text-label-sm block mb-1 text-on-surface-variant">Nombre</label>
+<input class="w-full bg-surface-container-lowest border-surface-variant rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm block mb-1 text-on-surface-variant">Mensaje</label>
+<textarea class="w-full bg-surface-container-lowest border-surface-variant rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="¿En qué podemos ayudarte?" rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg font-bold organic-transition hover:opacity-90">Enviar Mensaje</button>
+</form>
+</div>
+</div>
+<!-- Decorative Background Element -->
+<div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-secondary-fixed opacity-10 rounded-full blur-3xl"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-surface-variant/20">
+<div class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-md text-headline-md text-primary">El Buen Vecino</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">
+                    © 2024 El Buen Vecino. Cultivando confianza en la comunidad.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Preguntas Frecuentes</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Voluntariado</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for the header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('ambient-shadow', 'bg-surface/90', 'backdrop-blur-md');
+            } else {
+                header.classList.remove('ambient-shadow', 'bg-surface/90', 'backdrop-blur-md');
+            }
+        });
+
+        // Entrance animations for images
+        const observerOptions = {
+            threshold: 0.2
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section img').forEach(img => {
+            img.parentElement.classList.add('opacity-0', 'translate-y-8', 'organic-transition');
+            observer.observe(img.parentElement);
+        });
+    </script>
+</body></html>

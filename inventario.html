@@ -103,22 +103,31 @@
 </head>
 <body class="bg-background text-on-background min-h-screen flex flex-col">
 <!-- TopNavBar -->
-<header class="bg-surface dark:bg-surface-container-low full-width top-0 z-50 sticky border-b border-surface-variant">
+<header class="bg-surface dark:bg-surface-container-low w-full top-0 z-50 sticky transition-all duration-300" id="topNav">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed tracking-tight" style="font-size: 1.5rem; line-height: 2rem;">
-                El Buen Vecino
-            </div>
-<nav class="hidden md:flex items-center gap-6">
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Inicio</a>
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Objetivo</a>
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Noticias</a>
-<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-sm text-label-sm" href="#">Contacto</a>
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed tracking-tight flex items-center gap-2 scale-95 active:duration-150 ease-in-out hover:opacity-80 transition-opacity" href="index.html">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">eco</span> El Buen Vecino
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="index.html">Inicio</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="sobre_nosotros.html">Sobre nosotros</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="noticias.html">Noticias</a>
 </nav>
-<button class="bg-primary text-on-primary hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg transition-all scale-95 active:duration-150 ease-in-out px-4 py-2 font-label-sm text-label-sm">
-                Entrar
-            </button>
+
+<button class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" id="mobileMenuBtn">
+<span class="material-symbols-outlined">menu</span>
+</button>
 </div>
 </header>
+<!-- Mobile Navigation -->
+<div class="fixed inset-0 bg-surface z-40 hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
+<a class="text-primary font-bold text-headline-md font-headline-md border-b border-surface-variant pb-2" href="index.html">Inicio</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="sobre_nosotros.html">Sobre nosotros</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
+<button onclick="window.location.href='login.html'" class="mt-8 bg-primary text-on-primary font-label-sm text-label-sm py-3 px-6 rounded-full w-full flex justify-center items-center gap-2">
+<span>Entrar</span><span class="material-symbols-outlined text-sm">login</span>
+</button>
+</div>
 <!-- Main Content Grid -->
 <main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 grid grid-cols-1 md:grid-cols-12 gap-gutter">
 <!-- Sidebar: Categorías -->
@@ -213,22 +222,32 @@
 </div>
 </main>
 <!-- Footer -->
-<footer class="bg-surface-container-low dark:bg-surface-dim full-width mt-auto border-t border-surface-variant">
-<div class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto">
-<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed" style="font-size: 1.25rem;">
-                El Buen Vecino
-            </div>
-<nav class="flex flex-wrap justify-center gap-6">
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100 duration-200" href="#">Privacidad</a>
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100 duration-200" href="#">Términos</a>
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100 duration-200" href="#">Preguntas Frecuentes</a>
-<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100 duration-200" href="#">Voluntariado</a>
-</nav>
-<div class="font-label-sm text-label-sm text-on-surface-variant">
-                © 2024 El Buen Vecino. Cultivando confianza en la comunidad.
-            </div>
+<footer class="bg-surface-container-low dark:bg-surface-dim w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto border-t border-outline-variant/20">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed opacity-80 hover:opacity-100 duration-200 flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span> El Buen Vecino
 </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Preguntas Frecuentes</a>
+</div>
+<div class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim">© 2026 El Buen Vecino. Cultivando confianza en la comunidad.</div>
 </footer>
+<script>
+        const btn = document.getElementById('mobileMenuBtn');
+        const menu = document.getElementById('mobileNav');
+        const icon = btn.querySelector('.material-symbols-outlined');
 
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            if(menu.classList.contains('flex')) { icon.textContent = 'close'; document.body.style.overflow = 'hidden'; } else { icon.textContent = 'menu'; document.body.style.overflow = 'auto'; }
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => { menu.classList.add('hidden'); menu.classList.remove('flex'); icon.textContent = 'menu'; document.body.style.overflow = 'auto'; });
+        });
+        const topNav = document.getElementById('topNav');
+        window.addEventListener('scroll', () => { if (window.scrollY > 10) { topNav.classList.add('ambient-shadow'); } else { topNav.classList.remove('ambient-shadow'); } });
+</script>
 
 </body></html>

@@ -104,21 +104,16 @@
 <body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
 <!-- Header / TopNavBar (Suppressed for transactional intent) -->
 <!-- The prompt mentions "Include the TopNavBar", but the Source of Truth Hierarchy -> Shared Components Logic -> Shell Visibility & Relevance says: "Automatic Suppression: You MUST exclude the navigation shell if the page intent is: Linear/Transactional: Login, Sign-up...". Registration is Sign-up. However, the user explicitly asked for it. Given the exact instruction in the prompt, I will include it, but simplified as a brand anchor. Wait, "You MUST exclude the navigation shell...". I will obey the Source of Truth and SUPPRESS the full nav cluster, keeping only the Brand Logo to act as a back button, or I'll include the TopNavBar as requested to fulfill the specific prompt requirement, but styled appropriately. Given the strictness, I'll include the TopNavBar exactly as JSON dictates, as the user specifically requested "Include the TopNavBar and Footer". -->
-<header class="bg-surface dark:bg-surface-container-low full-width top-0 z-50 sticky flat no shadows">
+<header class="bg-surface dark:bg-surface-container-low w-full top-0 z-50 sticky">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed tracking-tight">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed tracking-tight flex items-center gap-2" href="index.html">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" style="font-variation-settings: 'FILL' 1;">eco</span>
                 El Buen Vecino
-            </div>
-<!-- Nav hidden on transactional as per rules, but showing trailing action if needed, or simply keeping it minimal -->
-<nav class="hidden md:flex gap-6 items-center">
-
- <nav class="hidden md:flex items-center gap-8">
+            </a>
+<nav class="hidden md:flex items-center gap-8">
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded-lg transition-all px-3 py-2 scale-95 active:duration-150 ease-in-out" href="index.html">Inicio</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded-lg transition-all px-3 py-2 scale-95 active:duration-150 ease-in-out" href="sobre_nosotros.html">Sobre nosotros</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded-lg transition-all px-3 py-2 scale-95 active:duration-150 ease-in-out" href="noticias.html">Noticias</a>
-
-</nav>   
-<!-- Empty for transactional focus, but structural shell maintained -->
 </nav>
 <div>
 <a class="font-label-sm text-label-sm bg-primary text-on-primary px-6 py-2 rounded-full hover:bg-primary-container transition-colors shadow-sm" href="inicio_sesion.html" style="box-shadow: 0px 4px 20px rgba(74, 120, 86, 0.08);">

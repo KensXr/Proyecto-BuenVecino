@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Iniciar Sesión - El Buen Vecino</title>
-<!-- Google Font -->
+<!-- Google Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
@@ -129,10 +129,18 @@
 </nav>
 <!-- Trailing Action -->
 <div class="flex items-center">
-
+<button class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" id="mobileMenuBtn">
+<span class="material-symbols-outlined">menu</span>
+</button>
 </div>
 </div>
 </header>
+<!-- Mobile Navigation -->
+<div class="fixed inset-0 bg-surface z-[90] hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="index.html">Inicio</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="sobre_nosotros.html">Sobre nosotros</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
+</div>
 <!-- Main Content: Split Login Screen -->
 <main class="flex-grow flex flex-col md:flex-row md:justify-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12 gap-8 md:gap-16">
 <!-- Right Side: Login Form -->
@@ -205,4 +213,29 @@
             </div>
 </div>
 </footer>
+<script>
+  const mobileBtn = document.getElementById('mobileMenuBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileIcon = mobileBtn.querySelector('.material-symbols-outlined');
+
+  mobileBtn.addEventListener('click', () => {
+    mobileNav.classList.toggle('hidden');
+    mobileNav.classList.toggle('flex');
+    if (mobileNav.classList.contains('flex')) {
+      mobileIcon.textContent = 'close';
+      document.body.style.overflow = 'hidden';
+    } else {
+      mobileIcon.textContent = 'menu';
+      document.body.style.overflow = 'auto';
+    }
+  });
+  mobileNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileNav.classList.add('hidden');
+      mobileNav.classList.remove('flex');
+      mobileIcon.textContent = 'menu';
+      document.body.style.overflow = 'auto';
+    });
+  });
+</script>
 </body></html>

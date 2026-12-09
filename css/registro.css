@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Estilos exclusivos de registro.html
+   ========================================================================== */
+
+/* Imagen decorativa de fondo del formulario */
+.registro-fondo {
+    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhln6xhuKy9mxzVI-lvnFjDnUd1SWVB52e_RV1Pgt2bLb4MRSTGkhTbGRHhCTT-PAx1HWzrIZx9fC17SRXUz4YlpBvC5CwM2Ka9ofVFpuW4lJUFoc6ndqsZQs-XPWSix7jAUIrpG9hAb-1hHv0Bi8qMtAI5EGpsVisa2fkM8Nczp4AlxoF0VYJ6UrjC-u3AXh3eUDtQOwEL06IDTK1943i3PMxVf4sDWOL1l7cOW7aqW4j4ARUyXmNzlhpDsNtKyn5sDI3uSjTxg');
+    background-size: cover;
+    background-position: center;
+}

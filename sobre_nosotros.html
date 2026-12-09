@@ -1,16 +1,58 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><title>Sobre Nosotros | El Buen Vecino</title><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed-dim":"#ffb68b","surface-container-highest":"#e4e2e1","primary-container":"#4a7856","on-tertiary-fixed":"#1c1c18","outline-variant":"#c1c9bf","on-tertiary-container":"#f4f1ea","surface":"#fbf9f8","on-primary-container":"#cbfed4","surface-tint":"#3a6847","inverse-on-surface":"#f2f0f0","primary":"#325f3f","on-secondary-fixed-variant":"#6f3810","surface-container-lowest":"#ffffff","background":"#fbf9f8","on-tertiary":"#ffffff","tertiary-fixed-dim":"#c9c6c0","primary-fixed-dim":"#a1d2aa","primary-fixed":"#bcefc5","on-secondary":"#ffffff","inverse-surface":"#303030","tertiary":"#565651","on-surface-variant":"#414941","on-background":"#1b1c1c","secondary":"#8c4f25","on-tertiary-fixed-variant":"#474742","on-secondary-fixed":"#321300","on-error":"#ffffff","surface-variant":"#e4e2e1","surface-container-low":"#f5f3f3","surface-container-high":"#eae8e7","secondary-fixed":"#ffdbc8","on-primary-fixed-variant":"#225031","on-error-container":"#93000a","tertiary-container":"#6f6e69","on-primary-fixed":"#00210d","surface-container":"#f0eded","outline":"#717971","inverse-primary":"#a1d2aa","on-secondary-container":"#794017","error-container":"#ffdad6","secondary-container":"#ffaf7d","surface-dim":"#dcd9d9","error":"#ba1a1a","on-primary":"#ffffff","surface-bright":"#fbf9f8","on-surface":"#1b1c1c","tertiary-fixed":"#e5e2db"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-mobile":"16px","container-max":"1200px","base":"8px","margin-desktop":"40px","gutter":"24px"},"fontFamily":{"display-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"]},"fontSize":{"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_4px_20px_rgba(74,120,86,0.05)]"><div class="h-20 max-w-[1200px] mx-auto px-margin-mobile lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary">diversity_1</span></div><span class="font-headline-md text-headline-md text-primary tracking-tight">El Buen Vecino</span></div><nav class="hidden md:flex items-center gap-8" data-active-classes="text-primary font-bold"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="inicio" href="index.html">Inicio</a><a aria-current="page" class="transition-colors text-primary font-bold" data-path="sobre_nosotros" href="">Sobre nosotros</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="noticias" href="noticias.html">Noticias</a></nav><div class="flex items-center gap-6"><a class="hidden md:inline-flex bg-primary text-on-primary font-label-sm text-label-sm px-6 py-2.5 rounded-full hover:shadow-lg transition-all transform hover:-translate-y-0.5" data-path="entrar" href="inicio_sesion.html">Entrar</a><div class="hidden md:flex w-8 h-8 rounded-full bg-primary items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><button class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" id="mobileMenuBtn"><span class="material-symbols-outlined">menu</span></button></div></div></header>
-<!-- Mobile Navigation -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sobre Nosotros | El Buen Vecino</title>
+<!-- Fuentes e íconos -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS y su configuración -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="js/tailwind-config.js"></script>
+<!-- Estilos propios -->
+<link href="css/reset.css" rel="stylesheet">
+<link href="css/estilos.css" rel="stylesheet">
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_4px_20px_rgba(74,120,86,0.05)]">
+<div class="h-20 max-w-[1200px] mx-auto px-margin-mobile lg:px-margin-desktop flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary">diversity_1</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary tracking-tight">El Buen Vecino</span>
+</div>
+<nav class="hidden md:flex items-center gap-8" data-active-classes="text-primary font-bold">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="inicio" href="index.html">Inicio</a>
+<a aria-current="page" class="transition-colors text-primary font-bold" data-path="sobre_nosotros" href="">Sobre nosotros</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="noticias" href="noticias.html">Noticias</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="hidden md:inline-flex bg-primary text-on-primary font-label-sm text-label-sm px-6 py-2.5 rounded-full hover:shadow-lg transition-all transform hover:-translate-y-0.5" data-path="entrar" href="inicio_sesion.html">Entrar</a>
+<div class="hidden md:flex w-8 h-8 rounded-full bg-primary items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+</div>
+<button class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" id="mobileMenuBtn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Menú de navegación para móvil -->
 <div class="fixed inset-0 bg-surface z-[90] hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="index.html">Inicio</a>
 <a aria-current="page" class="text-primary font-bold text-headline-md font-headline-md border-b border-surface-variant pb-2" href="sobre_nosotros.html">Sobre nosotros</a>
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
 <a class="mt-8 bg-primary text-on-primary font-label-sm text-label-sm py-3 px-6 rounded-full w-full flex justify-center items-center gap-2" href="inicio_sesion.html"><span>Entrar</span><span class="material-symbols-outlined text-sm">login</span></a>
-</div><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full relative">
-<!-- Decorative Ambient Gradients -->
+</div>
+<main class="w-full pt-20 bg-surface min-h-screen">
+<div class="flex flex-col w-full relative">
+<!-- Gradientes decorativos de fondo (solo estética, sin contenido) -->
 <div class="absolute top-0 right-0 w-[60vw] h-[60vw] bg-primary-fixed/20 rounded-full blur-[100px] -z-10 translate-x-1/3 -translate-y-1/3 pointer-events-none"></div>
 <div class="absolute bottom-0 left-0 w-[40vw] h-[40vw] bg-secondary-fixed/20 rounded-full blur-[80px] -z-10 -translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
-<!-- Section: Sobre nosotros -->
+<!-- Sección: presentación general "Sobre nosotros" -->
 <section class="w-full max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop pt-24 pb-16 lg:pb-24">
 <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-7 space-y-6">
@@ -32,21 +74,21 @@ Desde compartir herramientas hasta cuidar a las mascotas de un vecino enfermo, c
 </div>
 <div class="md:col-span-5 relative group">
 <div class="aspect-[4/3] rounded-[24px] overflow-hidden shadow-[0_4px_20px_rgba(74,120,86,0.08)] border border-outline-variant/30">
-<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-alt="A warm, candid photo of diverse neighbors of various ages laughing together in a shared community garden. The scene is bathed in golden hour sunlight, creating a welcoming and organic atmosphere. The colors are natural and warm, featuring soft greens and earth tones that align with a minimalist community-focused brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsQn9VOGKoYOfDYnuCeR43gm96z8vB3nUF4Zmcs4R69-LLunth4OUNtd3N_6a9ZxwOpncThAAK78Silh_g8XXII26gaXg6Gh5KFxjk8lWWUTj_mwBs130h9QG8oMWNa-SDFDNICC1vFU5UBXkT9cxvoJ4CdPEooxGVAQbjoMWovKj1JpHtz6pCzNJgaL1KED1Wjh-dzZu0fKg64E7W1YSZfptn9Hl1RIWIRna0Fk9SOUmMn_p3mgA9HmsmcMbZ6iZK7BoeU2gPWw"/>
+<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Fotografía cálida y espontánea de vecinos diversos de distintas edades riendo juntos en un huerto comunitario compartido. La escena está bañada por la luz dorada del atardecer, creando una atmósfera acogedora y orgánica, con colores naturales, verdes suaves y tonos tierra." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsQn9VOGKoYOfDYnuCeR43gm96z8vB3nUF4Zmcs4R69-LLunth4OUNtd3N_6a9ZxwOpncThAAK78Silh_g8XXII26gaXg6Gh5KFxjk8lWWUTj_mwBs130h9QG8oMWNa-SDFDNICC1vFU5UBXkT9cxvoJ4CdPEooxGVAQbjoMWovKj1JpHtz6pCzNJgaL1KED1Wjh-dzZu0fKg64E7W1YSZfptn9Hl1RIWIRna0Fk9SOUmMn_p3mgA9HmsmcMbZ6iZK7BoeU2gPWw"/>
 </div>
 </div>
 </div>
 </section>
-<!-- Section: Objetivo -->
+<!-- Sección: Objetivo / misión -->
 <section class="w-full max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop pb-32">
 <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start border-t border-outline-variant/20 pt-16 lg:pt-24">
 <div class="md:col-span-6 space-y-6 order-2 md:order-1">
 <div class="grid grid-cols-2 gap-4">
 <div class="aspect-square rounded-[24px] overflow-hidden shadow-[0_4px_20px_rgba(74,120,86,0.05)] hover:shadow-[0_12px_32px_rgba(74,120,86,0.12)] border border-outline-variant/30 group transition-all duration-500">
-<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110" data-alt="Close up of two people from different generations holding hands in a gesture of support and unity. The lighting is soft and high-key, emphasizing a clean and professional look within a warm community context. The image uses a palette of soft neutrals and sage green accents to match the brand identity of mutual aid." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw0k6RPT4RvpQ_tj4y-eQFku-Gm0y4caoDlKr0pUm_xAJz-79BFt-TNht2TYHcsWoSz4viUI2pxFrNBOpoKxr8lYOGLAFSfv4K1N385p-rR3_q7wmV_b8HbNc5UI2FRd-LvqJ2jjiD2f62oPMKOJPiTA-BUjzjnSOVoMdT4ycT10DJKONrhyfxmcOmgl4ToTjIpjRnqzaFsd4_EKRy9xg0RTQ5wqhOdACkTXoeGkKSEHW5_4Pgg438LSjHSTYsGVO9pi5lihikyA"/>
+<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110" data-alt="Primer plano de dos personas de generaciones distintas tomadas de la mano en un gesto de apoyo y unidad. La iluminación es suave y clara, con una estética limpia y profesional dentro de un contexto comunitario cálido, usando tonos neutros suaves y acentos en verde salvia." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw0k6RPT4RvpQ_tj4y-eQFku-Gm0y4caoDlKr0pUm_xAJz-79BFt-TNht2TYHcsWoSz4viUI2pxFrNBOpoKxr8lYOGLAFSfv4K1N385p-rR3_q7wmV_b8HbNc5UI2FRd-LvqJ2jjiD2f62oPMKOJPiTA-BUjzjnSOVoMdT4ycT10DJKONrhyfxmcOmgl4ToTjIpjRnqzaFsd4_EKRy9xg0RTQ5wqhOdACkTXoeGkKSEHW5_4Pgg438LSjHSTYsGVO9pi5lihikyA"/>
 </div>
 <div class="aspect-square rounded-[24px] overflow-hidden shadow-[0_4px_20px_rgba(74,120,86,0.05)] hover:shadow-[0_12px_32px_rgba(74,120,86,0.12)] border border-outline-variant/30 group mt-8 transition-all duration-500">
-<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110" data-alt="A top-down view of community members sharing a simple, healthy meal on a rustic wooden table. Hands are seen reaching for bread and fresh vegetables, symbolizing collaboration and local commerce. The lighting is bright and natural, maintaining a minimalist and organic feel that fosters trust and neighborly connection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXm97KkUBOD7O2qsemLiaDHi6D54FeU0a5vkroU1KwHmFYuC_kDlHC4M5Ziyweg2IyX_4gzZfNxULWvyhzGKsTlbgDu89IHIR83fmPw-wGXOjWFQbKs2ogfcPbiIZVImFyAJ0oTBYaLE4ydlk1akPX7ZsyZUBSC45bNWu_7QLM5OZp7XEw5p44MnhfMN_n3ZHAJhPiN5c2HmRzxrhziaMBZ-x0QsJI6J6dtrraK3KUQ71fkKLf2l2j01r1kuKzDUgUrifFKGvDuQ"/>
+<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110" data-alt="Vista superior de miembros de la comunidad compartiendo una comida sencilla y saludable en una mesa de madera rústica. Se ven manos alcanzando pan y verduras frescas, simbolizando la colaboración y el comercio local, con una iluminación brillante y natural que transmite confianza y cercanía vecinal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXm97KkUBOD7O2qsemLiaDHi6D54FeU0a5vkroU1KwHmFYuC_kDlHC4M5Ziyweg2IyX_4gzZfNxULWvyhzGKsTlbgDu89IHIR83fmPw-wGXOjWFQbKs2ogfcPbiIZVImFyAJ0oTBYaLE4ydlk1akPX7ZsyZUBSC45bNWu_7QLM5OZp7XEw5p44MnhfMN_n3ZHAJhPiN5c2HmRzxrhziaMBZ-x0QsJI6J6dtrraK3KUQ71fkKLf2l2j01r1kuKzDUgUrifFKGvDuQ"/>
 </div>
 </div>
 </div>
@@ -70,50 +112,10 @@ Buscamos reducir la alienación urbana mediante herramientas tecnológicas que f
 </div>
 </section>
 </div>
-<script>
-  const mobileBtn = document.getElementById('mobileMenuBtn');
-  const mobileNav = document.getElementById('mobileNav');
-  const mobileIcon = mobileBtn.querySelector('.material-symbols-outlined');
-
-  mobileBtn.addEventListener('click', () => {
-    mobileNav.classList.toggle('hidden');
-    mobileNav.classList.toggle('flex');
-    if (mobileNav.classList.contains('flex')) {
-      mobileIcon.textContent = 'close';
-      mobileIcon.style.fontVariationSettings = "'FILL' 1, 'wght' 500";
-      document.body.style.overflow = 'hidden';
-    } else {
-      mobileIcon.textContent = 'menu';
-      mobileIcon.style.fontVariationSettings = "'FILL' 0, 'wght' 400";
-      document.body.style.overflow = 'auto';
-    }
-  });
-  mobileNav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileNav.classList.add('hidden');
-      mobileNav.classList.remove('flex');
-      mobileIcon.textContent = 'menu';
-      mobileIcon.style.fontVariationSettings = "'FILL' 0, 'wght' 400";
-      document.body.style.overflow = 'auto';
-    });
-  });
-</script>
-<script>
-  // Marca activo el enlace "Sobre nosotros" en la navegación, siguiendo
-  // el mismo mecanismo data-active-classes que usan las demás páginas.
-  document.addEventListener('DOMContentLoaded', () => {
-    const navLinks = document.querySelectorAll('nav a[data-path]');
-    navLinks.forEach(link => {
-      if(link.getAttribute('data-path') === 'sobre_nosotros') {
-        const activeClasses = link.closest('nav').getAttribute('data-active-classes').split(' ');
-        link.classList.add(...activeClasses);
-        link.classList.remove('text-on-surface-variant');
-      }
-    });
-  });
-</script></main><footer class="bg-surface-container-low dark:bg-surface-dim w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto border-t border-outline-variant/20">
+</main>
+<footer class="bg-surface-container-low dark:bg-surface-dim w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto border-t border-outline-variant/20">
 <div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed opacity-80 hover:opacity-100 duration-200 flex items-center gap-2">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span> El Buen Vecino
+<span class="material-symbols-outlined icono-relleno">eco</span> El Buen Vecino
 </div>
 <div class="flex flex-wrap justify-center gap-6">
 <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Privacidad</a>
@@ -122,5 +124,6 @@ Buscamos reducir la alienación urbana mediante herramientas tecnológicas que f
 </div>
 <div class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim">© 2026 El Buen Vecino. Cultivando confianza en la comunidad.</div>
 </footer>
-
+<!-- Comportamiento de la navegación (menú móvil) -->
+<script src="js/navegacion.js"></script>
 </body></html>

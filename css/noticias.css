@@ -1,0 +1,14 @@
+/* ==========================================================================
+   Estilos exclusivos de noticias.html
+   ========================================================================== */
+
+/* Texto decorativo vertical "Boletín Comunitario" */
+.texto-vertical {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+/* Imagen de fondo de la tarjeta "Colaboración Estratégica" */
+.alianza-fondo {
+    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD-f0Gr90MUaTauAYjTdFJHSoyDSI7nGJLCrNQ3swZSeao5FPVIZ7zU1tyP_TcWXw2kTyrTioTKan6nRAgfe43lVdANOlIG3Zy0nb0UPCMB8GyzVi25c8d_q5HWVJTwXns3yHnzXwsRfOprk0R06pDzMgqwYbrGKeen266P5Ruo4xYi7-RsIrq0IJVTQJpTrxryf6-M-k4VWe-xnKBIfmJ9gP-5QvEBbyaFdiaN94e5c4l1azoACAY');
+}

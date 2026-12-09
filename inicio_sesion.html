@@ -1,133 +1,37 @@
 <!DOCTYPE html>
-
-<html lang="es"><head>
+<html lang="es">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Iniciar Sesión - El Buen Vecino</title>
-<!-- Google Fonts -->
+<title>Iniciar Sesion - El Buen Vecino</title>
+<!-- Fuentes web -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
-<!-- Material Symbols -->
+<!-- Iconos -->
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<!-- Tailwind CSS -->
+<!-- Tailwind CSS y su configuración -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<!-- Tailwind Configuration -->
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "tertiary-container": "#6f6e69",
-                        "on-primary-container": "#cbfed4",
-                        "surface": "#fbf9f8",
-                        "on-secondary-fixed-variant": "#6f3810",
-                        "surface-bright": "#fbf9f8",
-                        "secondary-fixed-dim": "#ffb68b",
-                        "on-surface": "#1b1c1c",
-                        "error-container": "#ffdad6",
-                        "on-background": "#1b1c1c",
-                        "surface-container-high": "#eae8e7",
-                        "primary-fixed": "#bcefc5",
-                        "secondary-container": "#ffaf7d",
-                        "on-tertiary-fixed-variant": "#474742",
-                        "outline-variant": "#c1c9bf",
-                        "on-tertiary-container": "#f4f1ea",
-                        "on-surface-variant": "#414941",
-                        "on-secondary": "#ffffff",
-                        "primary": "#325f3f",
-                        "secondary-fixed": "#ffdbc8",
-                        "background": "#fbf9f8",
-                        "on-primary-fixed": "#00210d",
-                        "surface-container-lowest": "#ffffff",
-                        "surface-container": "#f0eded",
-                        "on-tertiary": "#ffffff",
-                        "inverse-primary": "#a1d2aa",
-                        "on-error-container": "#93000a",
-                        "inverse-surface": "#303030",
-                        "error": "#ba1a1a",
-                        "surface-variant": "#e4e2e1",
-                        "primary-container": "#4a7856",
-                        "on-primary-fixed-variant": "#225031",
-                        "tertiary": "#565651",
-                        "on-tertiary-fixed": "#1c1c18",
-                        "on-primary": "#ffffff",
-                        "on-error": "#ffffff",
-                        "surface-container-highest": "#e4e2e1",
-                        "inverse-on-surface": "#f2f0f0",
-                        "secondary": "#8c4f25",
-                        "on-secondary-fixed": "#321300",
-                        "surface-dim": "#dcd9d9",
-                        "tertiary-fixed": "#e5e2db",
-                        "primary-fixed-dim": "#a1d2aa",
-                        "outline": "#717971",
-                        "on-secondary-container": "#794017",
-                        "surface-container-low": "#f5f3f3",
-                        "surface-tint": "#3a6847",
-                        "tertiary-fixed-dim": "#c9c6c0"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "margin-mobile": "16px",
-                        "gutter": "24px",
-                        "margin-desktop": "40px",
-                        "container-max": "1200px",
-                        "base": "8px"
-                    },
-                    "fontFamily": {
-                        "label-sm": ["Plus Jakarta Sans"],
-                        "display-lg": ["Plus Jakarta Sans"],
-                        "body-md": ["Plus Jakarta Sans"],
-                        "headline-md": ["Plus Jakarta Sans"],
-                        "body-lg": ["Plus Jakarta Sans"],
-                        "display-lg-mobile": ["Plus Jakarta Sans"]
-                    },
-                    "fontSize": {
-                        "label-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
-                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
-                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
-                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
-                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
-                    }
-                }
-            }
-        }
-    </script>
-<style>
-        /* Ambient shadow for cards */
-        .ambient-shadow {
-            box-shadow: 0px 4px 20px rgba(74, 120, 86, 0.08);
-        }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-    </style>
+<script src="js/tailwind-config.js"></script>
+<!-- Estilos propios -->
+<link href="css/estilos.css" rel="stylesheet"/>
 </head>
 <body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen antialiased">
-<!-- TopNavBar -->
+<!-- Barra de navegacion superior -->
 <header class="bg-surface w-full top-0 z-[100] fixed transition-all duration-300">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<!-- Brand -->
+<!-- Marca -->
 <a class="font-headline-md text-headline-md text-primary tracking-tight shrink-0 flex items-center gap-2" href="#">
-<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="material-symbols-outlined text-primary icono-relleno">eco</span>
                 El Buen Vecino
             </a>
-<!-- Navigation Links (Hidden on Mobile) -->
+<!-- Enlaces ocultos en movil -->
 <nav class="hidden md:flex items-center gap-8">
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded-lg transition-all px-3 py-2 scale-95 active:duration-150 ease-in-out" href="index.html">Inicio</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded-lg transition-all px-3 py-2 scale-95 active:duration-150 ease-in-out" href="sobre_nosotros.html">Sobre nosotros</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded-lg transition-all px-3 py-2 scale-95 active:duration-150 ease-in-out" href="noticias.html">Noticias</a>
-
 </nav>
-<!-- Trailing Action -->
+<!-- Acciones secundarias -->
 <div class="flex items-center">
 <button class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" id="mobileMenuBtn">
 <span class="material-symbols-outlined">menu</span>
@@ -135,28 +39,28 @@
 </div>
 </div>
 </header>
-<!-- Mobile Navigation -->
+<!-- Navegacion movil -->
 <div class="fixed inset-0 bg-surface z-[90] hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="index.html">Inicio</a>
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="sobre_nosotros.html">Sobre nosotros</a>
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
 </div>
-<!-- Main Content: Split Login Screen -->
+<!-- Pantalla de inicio de sesion -->
 <main class="flex-grow flex flex-col md:flex-row md:justify-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-28 pb-8 md:pt-32 md:pb-12 gap-8 md:gap-16">
-<!-- Right Side: Login Form -->
+<!-- Formulario de inicio de sesion -->
 <div class="flex-1 flex flex-col justify-center items-center w-full">
 <div class="w-full max-w-md bg-surface-container-lowest p-8 md:p-10 rounded-2xl ambient-shadow border border-surface-variant">
 <div class="mb-8 text-center md:text-left">
 <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary-container text-on-primary-container mb-4 md:hidden">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="material-symbols-outlined icono-relleno">eco</span>
 </div>
-<h1 class="font-headline-md text-headline-md text-on-surface mb-2">Iniciar sesión</h1>
-<p class="font-body-md text-body-md text-on-surface-variant">Nos alegra verte de nuevo por aquí.</p>
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">Iniciar sesion</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Nos alegra verte de nuevo por aqui.</p>
 </div>
-<form class="space-y-6" onsubmit="event.preventDefault();">
-<!-- Email Field -->
+<form class="space-y-6" id="formInicioSesion">
+<!-- Campo de correo -->
 <div class="space-y-2">
-<label class="block font-label-sm text-label-sm text-on-surface-variant" for="email">Correo electrónico</label>
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="email">Correo electronico</label>
 <div class="relative">
 <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
 <span class="material-symbols-outlined text-outline">mail</span>
@@ -164,11 +68,11 @@
 <input class="w-full pl-10 pr-4 py-3 bg-surface-bright border border-outline-variant rounded-lg text-on-surface font-body-md placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all shadow-sm" id="email" name="email" placeholder="tu@correo.com" required="" type="email"/>
 </div>
 </div>
-<!-- Password Field -->
+<!-- Campo de contrasena -->
 <div class="space-y-2">
 <div class="flex justify-between items-center">
-<label class="block font-label-sm text-label-sm text-on-surface-variant" for="password">Contraseña</label>
-<a class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors" href="#">¿Olvidaste tu contraseña?</a>
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="password">Contrasena</label>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors" href="#">Olvidaste tu contrasena?</a>
 </div>
 <div class="relative">
 <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
@@ -177,23 +81,23 @@
 <input class="w-full pl-10 pr-4 py-3 bg-surface-bright border border-outline-variant rounded-lg text-on-surface font-body-md placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all shadow-sm" id="password" name="password" placeholder="••••••••" required="" type="password"/>
 </div>
 </div>
-<!-- Primary Action -->
+<!-- Boton principal -->
 <button class="w-full py-3 px-4 bg-primary text-on-primary font-label-sm text-label-sm rounded-lg hover:bg-primary-container transition-colors shadow-sm flex items-center justify-center gap-2 group mt-8" type="submit">
-                        Iniciar sesión
+                        Iniciar sesion
                         <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
 </button>
 </form>
-<!-- Secondary Link -->
+<!-- Enlaces secundarios -->
 <div class="mt-8 pt-6 border-t border-surface-variant text-center">
 <p class="font-body-md text-body-md text-on-surface-variant">
-                        ¿No tienes una cuenta? 
+                        No tienes una cuenta? 
                         <a class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors ml-1" href="registro.html">Crea una</a>
 </p>
 </div>
 </div>
 </div>
 </main>
-<!-- Footer -->
+<!-- Pie de pagina -->
 <footer class="bg-surface-container-low border-t border-surface-variant mt-auto">
 <div class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto">
 <div class="flex items-center gap-2 opacity-80 hover:opacity-100 duration-200">
@@ -204,7 +108,7 @@
 </div>
 <nav class="flex flex-wrap justify-center gap-x-8 gap-y-4">
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacidad</a>
-<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Terminos</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Preguntas Frecuentes</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Voluntariado</a>
 </nav>
@@ -213,29 +117,8 @@
             </div>
 </div>
 </footer>
-<script>
-  const mobileBtn = document.getElementById('mobileMenuBtn');
-  const mobileNav = document.getElementById('mobileNav');
-  const mobileIcon = mobileBtn.querySelector('.material-symbols-outlined');
-
-  mobileBtn.addEventListener('click', () => {
-    mobileNav.classList.toggle('hidden');
-    mobileNav.classList.toggle('flex');
-    if (mobileNav.classList.contains('flex')) {
-      mobileIcon.textContent = 'close';
-      document.body.style.overflow = 'hidden';
-    } else {
-      mobileIcon.textContent = 'menu';
-      document.body.style.overflow = 'auto';
-    }
-  });
-  mobileNav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileNav.classList.add('hidden');
-      mobileNav.classList.remove('flex');
-      mobileIcon.textContent = 'menu';
-      document.body.style.overflow = 'auto';
-    });
-  });
-</script>
-</body></html>
+<!-- Comportamiento de la navegación y del formulario -->
+<script src="js/navegacion.js"></script>
+<script src="js/inicio_sesion.js"></script>
+</body>
+</html>

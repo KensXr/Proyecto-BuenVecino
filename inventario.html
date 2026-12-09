@@ -1,112 +1,25 @@
-<!DOCTYPE html><html class="light" lang="es" style=""><head>
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>Inventario del Comerciante - El Buen Vecino</title>
+<!-- Tailwind CSS y su configuración -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<!-- Fuentes e íconos -->
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "tertiary-container": "#6f6e69",
-                        "on-primary-container": "#cbfed4",
-                        "surface": "#fbf9f8",
-                        "on-secondary-fixed-variant": "#6f3810",
-                        "surface-bright": "#fbf9f8",
-                        "secondary-fixed-dim": "#ffb68b",
-                        "on-surface": "#1b1c1c",
-                        "error-container": "#ffdad6",
-                        "on-background": "#1b1c1c",
-                        "surface-container-high": "#eae8e7",
-                        "primary-fixed": "#bcefc5",
-                        "secondary-container": "#ffaf7d",
-                        "on-tertiary-fixed-variant": "#474742",
-                        "outline-variant": "#c1c9bf",
-                        "on-tertiary-container": "#f4f1ea",
-                        "on-surface-variant": "#414941",
-                        "on-secondary": "#ffffff",
-                        "primary": "#325f3f",
-                        "secondary-fixed": "#ffdbc8",
-                        "background": "#fbf9f8",
-                        "on-primary-fixed": "#00210d",
-                        "surface-container-lowest": "#ffffff",
-                        "surface-container": "#f0eded",
-                        "on-tertiary": "#ffffff",
-                        "inverse-primary": "#a1d2aa",
-                        "on-error-container": "#93000a",
-                        "inverse-surface": "#303030",
-                        "error": "#ba1a1a",
-                        "surface-variant": "#e4e2e1",
-                        "primary-container": "#4a7856",
-                        "on-primary-fixed-variant": "#225031",
-                        "tertiary": "#565651",
-                        "on-tertiary-fixed": "#1c1c18",
-                        "on-primary": "#ffffff",
-                        "on-error": "#ffffff",
-                        "surface-container-highest": "#e4e2e1",
-                        "inverse-on-surface": "#f2f0f0",
-                        "secondary": "#8c4f25",
-                        "on-secondary-fixed": "#321300",
-                        "surface-dim": "#dcd9d9",
-                        "tertiary-fixed": "#e5e2db",
-                        "primary-fixed-dim": "#a1d2aa",
-                        "outline": "#717971",
-                        "on-secondary-container": "#794017",
-                        "surface-container-low": "#f5f3f3",
-                        "surface-tint": "#3a6847",
-                        "tertiary-fixed-dim": "#c9c6c0"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "margin-mobile": "16px",
-                        "gutter": "24px",
-                        "margin-desktop": "40px",
-                        "container-max": "1200px",
-                        "base": "8px"
-                    },
-                    "fontFamily": {
-                        "label-sm": ["Plus Jakarta Sans"],
-                        "display-lg": ["Plus Jakarta Sans"],
-                        "body-md": ["Plus Jakarta Sans"],
-                        "headline-md": ["Plus Jakarta Sans"],
-                        "body-lg": ["Plus Jakarta Sans"],
-                        "display-lg-mobile": ["Plus Jakarta Sans"]
-                    },
-                    "fontSize": {
-                        "label-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
-                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
-                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
-                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
-                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
-                    }
-                }
-            }
-        }
-    </script>
-<style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .ambient-shadow { box-shadow: 0px 4px 20px rgba(74, 120, 86, 0.08); }
-    </style>
+<!-- Estilos propios -->
+<link href="css/estilos.css" rel="stylesheet">
+<link href="css/inventario.css" rel="stylesheet">
 </head>
 <body class="bg-background text-on-background min-h-screen flex flex-col">
-<!-- TopNavBar -->
+<!-- Barra de navegacion superior -->
 <header class="bg-surface dark:bg-surface-container-low w-full top-0 z-50 sticky transition-all duration-300" id="topNav">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
 <a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed tracking-tight flex items-center gap-2 scale-95 active:duration-150 ease-in-out hover:opacity-80 transition-opacity" href="index.html">
-<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">eco</span> El Buen Vecino
+<span class="material-symbols-outlined text-4xl icono-relleno">eco</span> El Buen Vecino
 </a>
 <nav class="hidden md:flex items-center gap-8">
 <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-lg px-2 py-1 scale-95 active:duration-150 ease-in-out" href="index.html">Inicio</a>
@@ -119,24 +32,24 @@
 </button>
 </div>
 </header>
-<!-- Mobile Navigation -->
+<!-- Navegacion movil -->
 <div class="fixed inset-0 bg-surface z-40 hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
 <a class="text-primary font-bold text-headline-md font-headline-md border-b border-surface-variant pb-2" href="index.html">Inicio</a>
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="sobre_nosotros.html">Sobre nosotros</a>
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
-<button onclick="window.location.href='login.html'" class="mt-8 bg-primary text-on-primary font-label-sm text-label-sm py-3 px-6 rounded-full w-full flex justify-center items-center gap-2">
+<a href="inicio_sesion.html" class="mt-8 bg-primary text-on-primary font-label-sm text-label-sm py-3 px-6 rounded-full w-full flex justify-center items-center gap-2">
 <span>Entrar</span><span class="material-symbols-outlined text-sm">login</span>
-</button>
+</a>
 </div>
-<!-- Main Content Grid -->
+<!-- Cuadricula principal -->
 <main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 grid grid-cols-1 md:grid-cols-12 gap-gutter">
-<!-- Sidebar: Categorías -->
+<!-- Barra lateral: Categorias -->
 <aside class="col-span-1 md:col-span-3">
 <div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow border border-surface-variant">
-<h2 class="font-headline-md text-headline-md text-primary mb-6 border-b border-surface-variant pb-2">Categorías</h2>
+<h2 class="font-headline-md text-headline-md text-primary mb-6 border-b border-surface-variant pb-2">Categorias</h2>
 <nav class="flex flex-col gap-2">
 <a class="flex items-center gap-3 p-3 rounded-lg hover:bg-surface-container-low transition-colors text-primary font-label-sm text-label-sm bg-primary-container/10" href="#">
-<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">nutrition</span>
+<span class="material-symbols-outlined icono-relleno" data-weight="fill">nutrition</span>
                         Frutas
                     </a>
 <a class="flex items-center gap-3 p-3 rounded-lg hover:bg-surface-container-low transition-colors text-on-surface-variant font-label-sm text-label-sm" href="#">
@@ -156,15 +69,13 @@
                         Bebidas
                     </a>
 </nav>
-<!-- Sketch Reference Image -->
-
 </div>
 </aside>
-<!-- Main Content Area: MENÚ -->
+<!-- Area principal: Menu -->
 <div class="col-span-1 md:col-span-9 flex flex-col gap-8">
 <!-- Acciones -->
 <section class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow border border-surface-variant">
-<h1 class="font-display-lg text-display-lg text-primary mb-2" style="font-size: 2rem; line-height: 2.5rem;">MENÚ</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-2">MENU</h1>
 <p class="font-body-md text-body-md text-on-surface-variant mb-6">Acciones a Realizar</p>
 <div class="flex flex-wrap gap-4">
 <button class="flex items-center gap-2 bg-surface text-primary border border-primary px-4 py-2 rounded-lg hover:bg-surface-container-low transition-colors font-label-sm text-label-sm">
@@ -178,15 +89,15 @@
                     </button>
 </div>
 </section>
-<!-- Inventory List / Status -->
+<!-- Lista de inventario y estado -->
 <section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
-<!-- Table Area -->
+<!-- Tabla de datos -->
 <div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow border border-surface-variant lg:col-span-3">
 <div class="overflow-x-auto">
 <table class="w-full text-left border-collapse">
 <thead>
 <tr class="border-b border-surface-variant text-on-surface-variant">
-<th class="pb-3 font-label-sm text-label-sm font-semibold">Sección</th>
+<th class="pb-3 font-label-sm text-label-sm font-semibold">Seccion</th>
 <th class="pb-3 font-label-sm text-label-sm font-semibold">Nombre producto</th>
 <th class="pb-3 font-label-sm text-label-sm font-semibold text-right">Cantidad</th>
 <th class="pb-3 font-label-sm text-label-sm font-semibold text-right">Estado</th></tr>
@@ -204,9 +115,9 @@
 <td class="py-4 text-right"><div class="flex items-center justify-end gap-2 text-primary"><span class="font-label-sm">Se cuenta con</span><span class="material-symbols-outlined text-sm">check_circle</span></div></td></tr>
 <tr class="border-b border-surface-variant hover:bg-surface-container-lowest transition-colors">
 <td class="py-4">Frutas</td>
-<td class="py-4 text-primary font-medium">Plátano</td>
+<td class="py-4 text-primary font-medium">Platano</td>
 <td class="py-4 text-right">0</td>
-<td class="py-4 text-right"><div class="flex items-center justify-end gap-2 text-error"><span class="font-label-sm">No se cuenta Aún</span><span class="material-symbols-outlined text-sm">cancel</span></div></td></tr>
+<td class="py-4 text-right"><div class="flex items-center justify-end gap-2 text-error"><span class="font-label-sm">No se cuenta aun</span><span class="material-symbols-outlined text-sm">cancel</span></div></td></tr>
 <tr class="hover:bg-surface-container-lowest transition-colors">
 <td class="py-4">Frutas</td>
 <td class="py-4 text-primary font-medium">Naranja</td>
@@ -216,38 +127,23 @@
 </table>
 </div>
 </div>
-<!-- Comerciante Status Area -->
-
 </section>
 </div>
 </main>
-<!-- Footer -->
+<!-- Pie de pagina -->
 <footer class="bg-surface-container-low dark:bg-surface-dim w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto border-t border-outline-variant/20">
 <div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed opacity-80 hover:opacity-100 duration-200 flex items-center gap-2">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span> El Buen Vecino
+<span class="material-symbols-outlined icono-relleno">eco</span> El Buen Vecino
 </div>
 <div class="flex flex-wrap justify-center gap-6">
 <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Privacidad</a>
-<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Terminos</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Preguntas Frecuentes</a>
 </div>
 <div class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim">© 2026 El Buen Vecino. Cultivando confianza en la comunidad.</div>
 </footer>
-<script>
-        const btn = document.getElementById('mobileMenuBtn');
-        const menu = document.getElementById('mobileNav');
-        const icon = btn.querySelector('.material-symbols-outlined');
+<!-- Comportamiento de la navegación (menú móvil y sombra al hacer scroll) -->
+<script src="js/navegacion.js"></script>
 
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-            menu.classList.toggle('flex');
-            if(menu.classList.contains('flex')) { icon.textContent = 'close'; document.body.style.overflow = 'hidden'; } else { icon.textContent = 'menu'; document.body.style.overflow = 'auto'; }
-        });
-        menu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => { menu.classList.add('hidden'); menu.classList.remove('flex'); icon.textContent = 'menu'; document.body.style.overflow = 'auto'; });
-        });
-        const topNav = document.getElementById('topNav');
-        window.addEventListener('scroll', () => { if (window.scrollY > 10) { topNav.classList.add('ambient-shadow'); } else { topNav.classList.remove('ambient-shadow'); } });
-</script>
-
-</body></html>
+</body>
+</html>

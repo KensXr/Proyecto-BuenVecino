@@ -1,0 +1,30 @@
+/* ==========================================================================
+   El Buen Vecino - Estilos compartidos por todas las páginas
+   (Los estilos de utilidad vienen de Tailwind; aquí solo van las clases propias)
+   ========================================================================== */
+
+/* Íconos de Material Symbols: contorno y peso normal por defecto */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Variante de ícono relleno.
+   Debe ir después de la regla anterior para tener prioridad sobre ella. */
+.icono-relleno {
+    font-variation-settings: 'FILL' 1;
+}
+
+/* Sombra suave con el tono verde de la marca */
+.ambient-shadow {
+    box-shadow: 0px 4px 20px rgba(74, 120, 86, 0.08);
+}
+
+/* Efecto de elevación al pasar el cursor por encima */
+.hover-lift {
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+.hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 30px rgba(74, 120, 86, 0.12);
+}

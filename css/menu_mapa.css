@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Estilos exclusivos de menu_mapa.html (mapa con Leaflet)
+   Este archivo debe cargarse después de leaflet.css
+   ========================================================================== */
+
+/* Contenedor del mapa */
+#map-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+/* Texto de créditos de OpenStreetMap más pequeño */
+.leaflet-control-attribution {
+    font-size: 10px;
+}
+
+/* Se ocultan los botones de zoom de Leaflet: la página usa sus propios botones */
+.leaflet-control-zoom {
+    display: none;
+}
+
+/* Mantiene las capas del mapa por debajo del menú móvil y la barra superior */
+#map-canvas .leaflet-pane,
+#map-canvas .leaflet-top,
+#map-canvas .leaflet-bottom,
+#map-canvas .leaflet-control-container {
+    z-index: 1;
+}
+
+/* Marcador personalizado del comercio de destino */
+.marcador-destino {
+    background: #325f3f;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(50, 95, 63, 0.4);
+    border: 3px solid #fff;
+}
+
+.marcador-destino .material-symbols-outlined {
+    color: #fff;
+    font-size: 18px;
+}

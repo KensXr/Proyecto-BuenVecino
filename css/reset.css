@@ -1,0 +1,30 @@
+/* ==========================================================================
+   Reinicio base para las páginas menu, menu_mapa, noticias y sobre_nosotros
+   ========================================================================== */
+
+/* Va dentro de una capa nativa de CSS (@layer), por lo que tiene menos
+   prioridad que las clases de Tailwind y no las sobrescribe. */
+@layer base {
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        overscroll-behavior: none;
+    }
+
+    main > :first-child {
+        margin-top: 0 !important;
+    }
+
+    main > :last-child {
+        margin-bottom: 0 !important;
+    }
+}
+
+/* Oculta las barras de desplazamiento (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+    display: none;
+}

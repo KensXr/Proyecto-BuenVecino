@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Registro - El Buen Vecino</title>
+<title>Registro: crea tu cuenta | El Buen Vecino</title>
+<!-- SEO: página de cuenta, fuera de los resultados de búsqueda -->
+<meta name="robots" content="noindex"/>
 <!-- Tailwind CSS y su configuración -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="js/tailwind-config.js"></script>
@@ -29,7 +31,7 @@
 </nav>
 <div>
 <a class="font-label-sm text-label-sm bg-primary text-on-primary px-6 py-2 rounded-full hover:bg-primary-container transition-colors ambient-shadow" href="inicio_sesion.html">
-                    Iniciar sesion
+                    Iniciar sesión
                 </a>
 </div>
 </div>
@@ -41,7 +43,7 @@
 <div class="w-full max-w-2xl bg-surface-container-lowest rounded-xl border border-surface-variant p-8 md:p-12 relative z-10 ambient-shadow">
 <div class="text-center mb-10">
 <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-2">Registro</h1>
-<p class="font-body-md text-body-md text-on-surface-variant">Unete a nuestra comunidad solidaria.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Únete a nuestra comunidad solidaria.</p>
 </div>
 <form class="space-y-8">
 <!-- Seccion de informacion personal -->
@@ -58,7 +60,7 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant block" for="telefono">Numero telefonico</label>
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="telefono">Número telefónico</label>
 <input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" id="telefono" name="telefono" placeholder="55 1234 5678" type="tel"/>
 </div>
 <div class="space-y-2">
@@ -74,14 +76,14 @@
 <hr class="border-surface-variant"/>
 <!-- Seccion de direccion -->
 <div class="space-y-6">
-<h2 class="font-headline-md text-headline-md text-on-surface">DIRECCION</h2>
+<h2 class="font-headline-md text-headline-md text-on-surface">DIRECCIÓN</h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 <div class="md:col-span-2 space-y-2">
 <label class="font-label-sm text-label-sm text-on-surface-variant block" for="calle">Calle</label>
 <input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" id="calle" name="calle" placeholder="Av. Principal" type="text"/>
 </div>
 <div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant block" for="numero">Numero</label>
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="numero">Número</label>
 <input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" id="numero" name="numero" placeholder="123" type="text"/>
 </div>
 </div>
@@ -92,7 +94,7 @@
 </div>
 <div class="space-y-2">
 <label class="font-label-sm text-label-sm text-on-surface-variant block" for="ciudad">Ciudad</label>
-<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" id="ciudad" name="ciudad" placeholder="Ciudad de Mexico" type="text"/>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" id="ciudad" name="ciudad" placeholder="Ciudad de México" type="text"/>
 </div>
 </div>
 <div class="space-y-2">
@@ -116,7 +118,7 @@
             </div>
 <div class="flex flex-wrap justify-center gap-6">
 <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 duration-200" href="#">Privacidad</a>
-<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 duration-200" href="#">Terminos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 duration-200" href="#">Términos</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 duration-200" href="#">Preguntas Frecuentes</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 duration-200" href="#">Voluntariado</a>
 </div>

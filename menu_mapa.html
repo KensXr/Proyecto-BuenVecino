@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Cómo llegar - El Buen Vecino</title>
+<title>Cómo llegar a El Rinconcito | El Buen Vecino</title>
+<!-- SEO: descripción, URL canónica y vista previa al compartir -->
+<meta name="description" content="Dirección, horario del día e indicaciones a pie para recoger alimentos en El Rinconcito, comercio aliado de El Buen Vecino."/>
+<link rel="canonical" href="https://kensxr.github.io/Proyecto-BuenVecino/menu_mapa.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="es_MX"/>
+<meta property="og:site_name" content="El Buen Vecino"/>
+<meta property="og:title" content="Cómo llegar a El Rinconcito | El Buen Vecino"/>
+<meta property="og:description" content="Dirección, horario del día e indicaciones a pie para recoger alimentos en El Rinconcito, comercio aliado de El Buen Vecino."/>
+<meta property="og:url" content="https://kensxr.github.io/Proyecto-BuenVecino/menu_mapa.html"/>
 <!-- Fuentes e íconos -->
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
@@ -28,7 +37,7 @@
 <nav class="hidden md:flex items-center gap-8" data-active-classes="text-primary font-bold">
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="inicio" href="index.html">Inicio</a>
 <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="objetivo" href="sobre_nosotros.html">Sobre nosotros</a>
-<a aria-current="page" class="transition-colors text-primary font-bold" data-path="noticias" href="noticias.html">Noticias</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" data-path="noticias" href="noticias.html">Noticias</a>
 </nav>
 <div class="flex items-center gap-6">
 <div class="hidden md:flex w-8 h-8 rounded-full bg-primary items-center justify-center">
@@ -44,7 +53,7 @@
 <div class="fixed inset-0 bg-surface z-[90] hidden flex-col pt-24 px-margin-mobile gap-6" id="mobileNav">
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="index.html">Inicio</a>
 <a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="sobre_nosotros.html">Sobre nosotros</a>
-<a aria-current="page" class="text-primary font-bold text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
+<a class="text-on-surface-variant text-headline-md font-headline-md border-b border-surface-variant pb-2" href="noticias.html">Noticias</a>
 </div>
 <main class="w-full pt-20 bg-surface min-h-screen">
 <div class="flex flex-col w-full relative">
@@ -56,7 +65,7 @@
 </div>
 <div>
 <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Destino</p>
-<h1 class="font-display-lg-mobile lg:font-display-lg text-display-lg-mobile lg:text-display-lg text-on-surface tracking-tight">El Rinconcito</h1>
+<h1 class="font-display-lg-mobile lg:font-display-lg text-display-lg-mobile lg:text-display-lg text-on-surface tracking-tight"><span class="sr-only">Cómo llegar a </span>El Rinconcito</h1>
 </div>
 </div>
 <div class="bg-surface-container rounded-[24px] p-6 lg:p-8 flex flex-col gap-6 shadow-[0_4px_24px_rgba(74,120,86,0.06)] relative overflow-hidden group">
@@ -65,15 +74,15 @@
 <div class="flex items-start gap-4">
 <span class="material-symbols-outlined text-secondary shrink-0 mt-1 icono-relleno">location_on</span>
 <div class="flex flex-col">
-<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Direccion</h3>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Av. Mariano Jimenez 123<br>Centro, 59300 La Piedad<br>Michoacan, Mexico</p>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-1">Dirección</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Av. Mariano Jiménez 123<br>Centro, 59300 La Piedad<br>Michoacán, México</p>
 </div>
 </div>
 <div class="w-full h-[1px] bg-outline-variant/30"></div>
 <div class="flex items-start gap-4">
 <span class="material-symbols-outlined text-secondary shrink-0 mt-1 icono-relleno">schedule</span>
 <div class="flex flex-col">
-<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Horario Hoy</h3>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-1">Horario Hoy</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Abierto hasta las 20:30</p>
 <div class="flex items-center gap-2 mt-2">
 <span class="w-2 h-2 rounded-full bg-[#4CAF50] animate-pulse"></span>
@@ -86,9 +95,9 @@
 <div class="bg-primary text-on-primary rounded-[24px] p-6 lg:p-8 flex flex-col gap-4 shadow-[0_8px_32px_rgba(50,95,63,0.2)] transform transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(50,95,63,0.25)]">
 <div class="flex items-center gap-3 mb-2">
 <span class="material-symbols-outlined text-primary-fixed icono-relleno">directions_walk</span>
-<h3 class="font-headline-md text-headline-md">Indicaciones a pie</h3>
+<h2 class="font-headline-md text-headline-md">Indicaciones a pie</h2>
 </div>
-<p class="font-body-lg text-body-lg opacity-90 leading-relaxed font-light">Sigue la calle principal por 200m, gira a la derecha en la farmacia y encontraras el local a mano izquierda, frente al parque.</p>
+<p class="font-body-lg text-body-lg opacity-90 leading-relaxed font-light">Sigue la calle principal por 200m, gira a la derecha en la farmacia y encontrarás el local a mano izquierda, frente al parque.</p>
 <div class="mt-4 flex gap-3"></div>
 </div>
 </div>
@@ -120,17 +129,17 @@
 <p class="text-on-surface-variant font-body-md text-body-md">Fomentando la solidaridad local y la confianza entre vecinos para una comunidad mas fuerte.</p>
 </div>
 <div class="flex flex-col gap-4">
-<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Legal</h4>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Legal</h3>
 <a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" data-path="privacidad" href="#">Privacidad</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" data-path="terminos" href="#">Terminos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" data-path="terminos" href="#">Términos</a>
 </div>
 <div class="flex flex-col gap-4">
-<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Comunidad</h4>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Comunidad</h3>
 <a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" data-path="faq" href="#">Preguntas Frecuentes</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" data-path="voluntariado" href="#">Voluntariado</a>
 </div>
 <div class="flex flex-col gap-4">
-<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Contacto</h4>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Contacto</h3>
 <p class="text-on-surface-variant text-body-md">hola@buenvecino.com</p>
 <div class="flex gap-4 mt-2">
 <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary">share</span>
@@ -140,7 +149,7 @@
 </div>
 <div class="pt-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant font-label-sm text-label-sm">
 <span class="">© 2026 El Buen Vecino. Hecho con amor para la comunidad.</span>
-<div class="flex gap-6"><span class="">La Piedad, Michoacan</span></div>
+<div class="flex gap-6"><span class="">La Piedad, Michoacán</span></div>
 </div>
 </div>
 </footer>
